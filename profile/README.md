@@ -51,9 +51,9 @@ Tell the editor what should be different, and Teleplay rebuilds the game and tes
 
 ## Good to know
 
-- 2D games, and 3D in beta for testers. Multiplayer is in beta.
+- 2D, 2.5D (a side view with depth, or isometric) and 3D games. Multiplayer is in beta.
 - Playing, remixing and saving games is free. Building your own is on the Pro and Extreme plans.
-- English and Turkish. For ages 13 and up.
+- The site is available in 13 languages. For ages 13 and up. Teleplay runs regular game jams: [teleplay.ai/jam](https://www.teleplay.ai/jam).
 - Found a security problem? Please email info@teleplay.ai instead of opening an issue ([SECURITY](https://github.com/teleplayai/.github/blob/main/SECURITY.md)).
 
 <sub>Teleplay (teleplay.ai) is an AI game maker by Electrica, Inc. It is not the TV-script, short-drama or streaming tool that shares the name.</sub>
